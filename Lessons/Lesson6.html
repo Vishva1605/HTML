@@ -1,0 +1,112 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        *{
+            margin: 0px;
+            padding: 0px;
+            box-sizing: border-box;
+        }
+        nav{
+            color: white;
+            background-color:rgb(169, 169, 169);
+            height: 80px;
+            padding: 20px;
+        }
+        header{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background-color: orchid;
+            justify-content: center;
+            align-items: center;
+            height: 200px;
+        }
+        main{
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            background-color: red;
+            justify-content: center;
+            align-items: center;
+            height: 400px;
+        }
+        figure{
+            height: 200px;
+            width: 300px;
+            background-color: #fff;
+            text-align: center;
+            padding: 15px;
+        }
+        img{
+            height: 90%;
+            text-shadow: 0px 0px 5px;
+            &:hover{
+                transform: scale(1.1);
+            }
+        }
+        section{
+            display: flex;
+            flex-direction: row;
+            gap: 20px;
+            background-color: orange;
+            height: 250px;
+            padding: 20px;
+        }
+        aside{
+            background-color: lightblue;
+            flex-basis: 50%;
+        }
+        article{
+            background-color: lightgreen;
+            flex-basis: 50%;
+        }
+        footer{
+            background-color: greenyellow;
+            display: flex;
+            height: 150px;
+            justify-content: center;
+            align-items: center;
+        }
+
+    </style>
+</head>
+<body>
+    <!-- Semantic tags in Html -->
+     <nav>
+        <h2>Semantic Logo</h2>
+     </nav>
+     <header>
+        <h1>Welcome to Section Tag in HTML</h1>
+        <p>Semantic Tag Have Some meaning</p>
+        <a href="">Get More Info</a>
+     </header>
+     <main>
+        <h2>How to add Image</h2>
+        <figure>
+            <img src="./src/images.jpg" alt="">
+            <figcaption>Doremon Image</figcaption>
+        </figure>
+     </main>
+     <section>
+        <aside>
+            <h2>I am Aside Tag</h2>
+        </aside>
+        <article>
+            <h2>I am Article Tag</h2>
+        </article>
+     </section>
+     <footer>
+        <details>
+            <summary>
+                click here to know something
+            </summary>
+            <h2>secret message</h2>
+            <p>hidden talent</p>
+        </details>
+     </footer>
+</body>
+</html>
